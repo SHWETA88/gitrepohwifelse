@@ -19,7 +19,7 @@ public class RemoveDuplicate {
 		
 		System.out.println("Original numbers: "+numbers);
 		System.out.println("Sorted and unique numbers: "+uniqueList);
-		System.out.println("Hello");
+		System.out.println("Hello, Welcome ");
 
 	}
 
